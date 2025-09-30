@@ -1,0 +1,28 @@
+
+a{
+    color: rgb(0, 102, 255) !important;
+}
+
+.question-list{
+    border: 1px solid rgb(201, 115, 115) !important ;
+    padding: 10px !important;
+}
+
+.question-list >a{
+    text-decoration:none;
+}
+
+a{
+    text-decoration: none !important;
+}
+.answer-wrapper{
+    padding: 5px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 2px;
+}
+
+.my-questions{
+    display: flex;
+    justify-content: space-between;
+ 
+}
